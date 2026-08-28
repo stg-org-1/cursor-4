@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": "user-001",
+      "email": "jane.doe@example.com",
+      "name": "Jane Doe",
+      "role": "member",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    }
+  ]
+}
